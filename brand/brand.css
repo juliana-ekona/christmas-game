@@ -1,0 +1,163 @@
+/* ekona brand tokens and shared components (Brand Guidelines v1.0, June 2025)
+   Colours: Red #DA291C, Charcoal #111827, White #FFFFFF, Light Red #FEF2F2
+   Type: Calibri for all communications; Univa Nova for the logo only.
+   Swiss typography: left-aligned text, clean spacing. */
+
+:root {
+  --ekona-red: #da291c;
+  --ekona-red-dark: #b32116;
+  --ekona-charcoal: #111827;
+  --ekona-white: #ffffff;
+  --ekona-light-red: #fef2f2;
+
+  --bg: var(--ekona-white);
+  --surface: var(--ekona-white);
+  --text: var(--ekona-charcoal);
+  --text-muted: #4b5563;
+  --border: #e5e7eb;
+  --hover: var(--ekona-light-red);
+  --accent: var(--ekona-red);
+  --accent-hover: var(--ekona-red-dark);
+  --accent-text: var(--ekona-white);
+  --focus: var(--ekona-red);
+
+  --radius: 4px;
+  --shadow-card: 0 12px 32px rgba(17, 24, 39, 0.14);
+  --shadow-overlay: 0 16px 40px rgba(17, 24, 39, 0.32);
+  --font: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Masthead */
+.masthead {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.masthead__logo {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
+.masthead__title {
+  margin: 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--accent);
+  color: var(--text);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+}
+
+/* Page */
+.page {
+  max-width: 948px;
+  margin: 0 auto;
+  padding: 40px 24px 56px;
+}
+
+.pagehead {
+  max-width: 900px;
+  margin: 0 auto 28px;
+}
+
+.pagehead h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+  text-transform: uppercase;
+}
+
+.pagehead p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.pagehead p::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-bottom: 12px;
+  background: var(--accent);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border: 1px solid var(--text);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--hover);
+}
+
+.btn--primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.btn--primary:hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+}
+
+/* Icons */
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

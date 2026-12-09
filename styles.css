@@ -66,8 +66,9 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
+  border-top: 4px solid var(--accent);
   box-shadow: var(--shadow-overlay);
-  text-align: center;
+  text-align: left;
 }
 
 .overlay__panel h2 {
@@ -104,6 +105,12 @@
   background: var(--surface);
   color: var(--text);
   cursor: pointer;
+}
+
+.pad:hover,
+.pad:active {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .pad:hover {
